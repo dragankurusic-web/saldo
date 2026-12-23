@@ -1,0 +1,17 @@
+{
+  "name": "Saldo",
+  "short_name": "Saldo",
+  "lang": "bs",
+  "start_url": "/saldo/",
+  "scope": "/saldo/",
+  "display": "standalone",
+  "background_color": "#f5f6f8",
+  "theme_color": "#f5f6f8",
+  "icons": [
+    {
+      "src": "/saldo/icon.png",
+      "sizes": "1024x1024",
+      "type": "image/png"
+    }
+  ]
+}
